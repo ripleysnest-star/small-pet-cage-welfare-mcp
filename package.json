@@ -1,0 +1,28 @@
+{
+  "name": "@ripleysnest/small-pet-cage-welfare",
+  "version": "1.0.0",
+  "description": "Zero-dependency UK/US small-pet cage floor area, volume, and bar spacing welfare evaluator (rats, hamsters, mice, guinea pigs) with stdio MCP server.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "small-pet-cage-welfare-mcp": "./bin/mcp-server.js"
+  },
+  "homepage": "https://bruxlings.com/pages/cage-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ripleysnest-star/small-pet-cage-welfare-mcp.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bx",
+    "small-pet-cage-welfare-mcp"
+  ]
+}

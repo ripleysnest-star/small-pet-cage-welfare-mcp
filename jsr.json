@@ -1,0 +1,5 @@
+{
+  "name": "@ripleysnest/small-pet-cage-welfare",
+  "version": "1.0.0",
+  "exports": "./src/index.js"
+}
