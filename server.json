@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ripleysnest-star/small-pet-cage-welfare-mcp",
-  "description": "Zero-dependency UK/US small-pet cage floor area, volume, and bar spacing welfare evaluator (rats, hamsters, mice, guinea pigs) with stdio MCP server.",
+  "description": "UK/US small-pet cage floor area and bar-spacing welfare evaluator MCP server.",
   "repository": {
     "url": "https://github.com/ripleysnest-star/small-pet-cage-welfare-mcp",
     "source": "github"
